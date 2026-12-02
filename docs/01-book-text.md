@@ -1,5 +1,7 @@
 # 책 원문 검색: 명세와 코드 연결
 
+실제 개발 명세: [spec.md](../specs/103-book-passages/spec.md) · [데이터 모델](../specs/103-book-passages/data-model.md)
+
 이 문서는 채용 검토를 위해 원본 `specs/103-book-passages`와 검색 실험 기록을 요약한 것입니다. 당시 원본 명세의 사본이 아닙니다.
 
 ## 문제와 요구사항

@@ -1,5 +1,7 @@
 # 책 카드: 명세와 코드 연결
 
+실제 개발 명세: [spec.md](../specs/104-book-card/spec.md) · [데이터 모델](../specs/104-book-card/data-model.md)
+
 채용 검토용 요약. 원본 `specs/104-book-card/spec.md`와 `app/book_card` 구현을 바탕으로 작성했다. 기능을 설명하는 명세와 발췌 코드를 함께 읽을 수 있게 구성했다.
 
 ## 제품 문제와 남은 한계

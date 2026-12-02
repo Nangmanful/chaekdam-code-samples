@@ -1,0 +1,78 @@
+{
+  "prepared_at": "2026-12-03",
+  "source": "ASM-1st/chaekdam-mvp local working tree",
+  "files": [
+    {
+      "file": "specs/103-book-passages/spec.md",
+      "source_path": "specs/103-book-passages/spec.md",
+      "sha256": "babf0874631cbe85262d3e4700cbd8bb3cfe5c2f6b396f0127b75c7f384d6d6a",
+      "transformation": "none; exact bytes copied from local working tree"
+    },
+    {
+      "file": "specs/103-book-passages/data-model.md",
+      "source_path": "specs/103-book-passages/data-model.md",
+      "sha256": "f33208c6555259dbc6e5c997b1c34d7fef1f1e8d9204f5e413c09612f737689e",
+      "transformation": "none; exact bytes copied from local working tree"
+    },
+    {
+      "file": "specs/103-book-passages/contracts/book-text-availability.md",
+      "source_path": "specs/103-book-passages/contracts/book-text-availability.md",
+      "sha256": "005cb6e4c97816ba1b2dfeace3197d4f7e3d7634ecaa9a1619572a5aac6a414c",
+      "transformation": "none; exact bytes copied from local working tree"
+    },
+    {
+      "file": "specs/103-book-passages/contracts/book-text-manifest.md",
+      "source_path": "specs/103-book-passages/contracts/book-text-manifest.md",
+      "sha256": "5c64ac6e82f6a054e40d8108c9f213248e998c882b0e25fa588db28719ebde13",
+      "transformation": "none; exact bytes copied from local working tree"
+    },
+    {
+      "file": "specs/103-book-passages/contracts/indexer.md",
+      "source_path": "specs/103-book-passages/contracts/indexer.md",
+      "sha256": "037505ed2d7780260b123dee161c91077c0cc96eb43f2581c16401146f1e341a",
+      "transformation": "none; exact bytes copied from local working tree"
+    },
+    {
+      "file": "specs/103-book-passages/contracts/prepare-book-text.md",
+      "source_path": "specs/103-book-passages/contracts/prepare-book-text.md",
+      "sha256": "b995c236e8d67f272fccb38b665d0e0eefa0741ee857154b55e31ff053633c49",
+      "transformation": "none; exact bytes copied from local working tree"
+    },
+    {
+      "file": "specs/103-book-passages/contracts/reply-with-book-text.md",
+      "source_path": "specs/103-book-passages/contracts/reply-with-book-text.md",
+      "sha256": "033aba75508f3c1f3174da5bceabf6d9f35552841b7420052f3c4ab105e917d4",
+      "transformation": "none; exact bytes copied from local working tree"
+    },
+    {
+      "file": "specs/104-book-card/spec.md",
+      "source_path": "specs/104-book-card/spec.md",
+      "sha256": "3508345671d52e94fb12f362608e9bc1a2b7af1dd8fc7f66f63c49eaa094b1b0",
+      "transformation": "none; exact bytes copied from local working tree"
+    },
+    {
+      "file": "specs/104-book-card/data-model.md",
+      "source_path": "specs/104-book-card/data-model.md",
+      "sha256": "375f932c3deb3a62d44ea06e8deff2fa2af4cfc1ea3e7937bc6ebc28e7e3d5a5",
+      "transformation": "none; exact bytes copied from local working tree"
+    },
+    {
+      "file": "specs/104-book-card/contracts/admin-book-cards.md",
+      "source_path": "specs/104-book-card/contracts/admin-book-cards.md",
+      "sha256": "9e633d04600bc64ee9153b77eab0e1e117d62e9652561ecb51de3aa89971ce85",
+      "transformation": "none; exact bytes copied from local working tree"
+    },
+    {
+      "file": "specs/104-book-card/contracts/internal-book-card.md",
+      "source_path": "specs/104-book-card/contracts/internal-book-card.md",
+      "sha256": "ff1f109a3ff857f1a0429e5e29cc4816eeec3348003a37dc1b95204b7ff22489",
+      "transformation": "none; exact bytes copied from local working tree"
+    },
+    {
+      "file": "specs/104-book-card/contracts/reply-with-book-card.md",
+      "source_path": "specs/104-book-card/contracts/reply-with-book-card.md",
+      "sha256": "ea3c92276fe295f26297f9f98a5dee9c5e07f660299ed1e254d6ee4c2e6db458",
+      "transformation": "none; exact bytes copied from local working tree"
+    }
+  ]
+}
