@@ -1,0 +1,151 @@
+{
+  "prepared_at": "2026-12-03",
+  "source": "local working copy; no remote fetch or commit identity asserted",
+  "snapshots": [
+    {
+      "file": "excerpts/book_text/retriever.py",
+      "source_path": "services/conversation-service/app/book_text/retriever.py",
+      "source_sha256_lf": "cdb7ce7de4b700e6a05ec2a183a10751d76f89994299d6960c64d2f7a6a2971f",
+      "sha256": "cdb7ce7de4b700e6a05ec2a183a10751d76f89994299d6960c64d2f7a6a2971f",
+      "source_line_ranges": [
+        [
+          1,
+          163
+        ]
+      ],
+      "transformation": "LF normalization only"
+    },
+    {
+      "file": "excerpts/book_text/embedding.py",
+      "source_path": "services/conversation-service/app/book_text/embedding.py",
+      "source_sha256_lf": "41df7559051ffba5a2369018ca281809c7ec8377fbbdb096de7491e2b1356b6b",
+      "sha256": "41df7559051ffba5a2369018ca281809c7ec8377fbbdb096de7491e2b1356b6b",
+      "source_line_ranges": [
+        [
+          1,
+          64
+        ]
+      ],
+      "transformation": "LF normalization only"
+    },
+    {
+      "file": "excerpts/book_card/schema.py",
+      "source_path": "services/conversation-service/app/book_card/schema.py",
+      "source_sha256_lf": "503215f7784bcf17cc92e97afbf966f077b4b1254fb20e6b0b02287c32009008",
+      "sha256": "503215f7784bcf17cc92e97afbf966f077b4b1254fb20e6b0b02287c32009008",
+      "source_line_ranges": [
+        [
+          1,
+          96
+        ]
+      ],
+      "transformation": "LF normalization only"
+    },
+    {
+      "file": "excerpts/book_card/builder_excerpt.py",
+      "source_path": "services/conversation-service/app/book_card/builder.py",
+      "source_sha256_lf": "f709898b58e23c9045b2bf6cb84636ed8ef836173fd49440a54efa801459d69b",
+      "sha256": "1d0e5c82b417eaa145279f41b36053e6269a3f8cc5281f6914f6ee640f2b7b6c",
+      "source_line_ranges": [
+        [
+          72,
+          72
+        ],
+        [
+          75,
+          75
+        ],
+        [
+          78,
+          78
+        ],
+        [
+          82,
+          82
+        ],
+        [
+          99,
+          99
+        ],
+        [
+          102,
+          102
+        ],
+        [
+          134,
+          138
+        ],
+        [
+          141,
+          153
+        ],
+        [
+          156,
+          172
+        ],
+        [
+          187,
+          190
+        ],
+        [
+          210,
+          211
+        ],
+        [
+          306,
+          339
+        ],
+        [
+          366,
+          418
+        ],
+        [
+          469,
+          475
+        ],
+        [
+          477,
+          513
+        ],
+        [
+          556,
+          583
+        ],
+        [
+          586,
+          588
+        ],
+        [
+          591,
+          599
+        ],
+        [
+          602,
+          636
+        ]
+      ],
+      "transformation": "LF normalization; selected declarations only; future annotation header and class wrapper added"
+    },
+    {
+      "file": "excerpts/book_card/prompts_excerpt.py",
+      "source_path": "services/conversation-service/app/book_card/prompts.py",
+      "source_sha256_lf": "1e587578487b4ef2b6f478c6a76c7176a44e25f4607dcf33c3faa0f4294fb851",
+      "sha256": "d201e83eb51db9afcb51a56533c91901eb50d42c3966444e8bd3f2b6ebd5f006",
+      "source_line_ranges": [
+        [
+          24,
+          44
+        ],
+        [
+          46,
+          78
+        ],
+        [
+          80,
+          121
+        ]
+      ],
+      "transformation": "LF normalization; selected declarations only; future annotation header and class wrapper added"
+    }
+  ]
+}

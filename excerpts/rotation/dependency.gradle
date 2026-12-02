@@ -1,0 +1,2 @@
+// Exact dependency line from the historical build file.
+implementation 'com.amazonaws.secretsmanager:aws-secretsmanager-jdbc:2.0.2'

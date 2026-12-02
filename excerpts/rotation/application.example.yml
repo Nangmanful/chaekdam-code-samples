@@ -1,0 +1,6 @@
+# Sanitized illustration: URL and secret identifier must be supplied externally.
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    driver-class-name: ${DB_DRIVER:org.postgresql.Driver}

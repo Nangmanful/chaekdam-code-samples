@@ -1,0 +1,55 @@
+{
+  "prepared_at": "2026-12-01",
+  "source_repository": "ASM-1st/chaekdam-mvp (private)",
+  "source_head_observed": "8299a10828cc09a24d5fb7176326572b8ab25036",
+  "snapshots": [
+    {
+      "file": "excerpts/presence/PresenceService.java",
+      "source_path": "services/user-service/src/main/java/com/chaekdam/userservice/presence/PresenceService.java",
+      "commit": "2db4fc55e2572153c7c45c7d65a328eb3d63c0ba",
+      "transformation": "CRLF normalized to LF; otherwise unchanged",
+      "sha256": "eba91ae1178148a7de7f522d51df56624e81c374127c47c5438440bd59301787"
+    },
+    {
+      "file": "excerpts/presence/PresenceDtos.java",
+      "source_path": "services/user-service/src/main/java/com/chaekdam/userservice/presence/dto/PresenceDtos.java",
+      "commit": "2db4fc55e2572153c7c45c7d65a328eb3d63c0ba",
+      "transformation": "CRLF normalized to LF; otherwise unchanged",
+      "sha256": "c912de36d61d687ee6486a2a2883f4bcc231d14dcab99328639a142bc4057033"
+    },
+    {
+      "file": "excerpts/presence/TimerState.java",
+      "source_path": "services/user-service/src/main/java/com/chaekdam/userservice/presence/TimerState.java",
+      "commit": "2db4fc55e2572153c7c45c7d65a328eb3d63c0ba",
+      "transformation": "CRLF normalized to LF; otherwise unchanged",
+      "sha256": "e474729385d81ef9f7bc9f429c38d8d2c4aef5e75a32c2671bd07000a0ec41c8"
+    },
+    {
+      "file": "excerpts/presence/PresenceExpiryTest.java",
+      "source_path": "services/user-service/src/test/java/com/chaekdam/userservice/presence/PresenceExpiryTest.java",
+      "commit": "2db4fc55e2572153c7c45c7d65a328eb3d63c0ba",
+      "transformation": "CRLF normalized to LF; otherwise unchanged",
+      "sha256": "be2ca0ee62b40fa8bd457ca6054c472393c0243b5ea9c8d454a739bfc2581a5b"
+    },
+    {
+      "file": "excerpts/mobile/use-presence-publisher.ts",
+      "source_path": "apps/mobile/features/room/use-presence-publisher.ts",
+      "commit": "2db4fc55e2572153c7c45c7d65a328eb3d63c0ba",
+      "transformation": "CRLF normalized to LF; otherwise unchanged",
+      "sha256": "9afd071e14ae8a2ff34c956bc948d29e00ab2b644aec30ea7c4e6a91ec4259f8"
+    },
+    {
+      "file": "excerpts/mobile/use-presence-publisher.test.tsx",
+      "source_path": "apps/mobile/features/room/__tests__/use-presence-publisher.test.tsx",
+      "commit": "2db4fc55e2572153c7c45c7d65a328eb3d63c0ba",
+      "transformation": "CRLF normalized to LF; otherwise unchanged",
+      "sha256": "6ba299a70816958a1c6614028916aee8fd2f914b42ecd1d2752a6e8163230be8"
+    }
+  ],
+  "operational_commits": [
+    "940f544e62556a613da7636f9b958f9187d73e3d",
+    "4e3aa8ac777367455c8c16de7b3d6d5d9cbf85ef"
+  ],
+  "demo": "New review-only harness; production toItem/elapsedOf bodies copied with DTO qualification only",
+  "rotation_examples": "Dependency and driver selection are source lines; remaining configuration is newly sanitized illustration"
+}
