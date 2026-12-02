@@ -1,6 +1,6 @@
 {
   "prepared_at": "2026-12-03",
-  "source": "local working copy; no remote fetch or commit identity asserted",
+  "source": "ASM-1st/chaekdam-mvp dev",
   "snapshots": [
     {
       "file": "excerpts/book_text/retriever.py",
@@ -147,5 +147,6 @@
       ],
       "transformation": "LF normalization; selected declarations only; future annotation header and class wrapper added"
     }
-  ]
+  ],
+  "commit": "2bcc7853c7255039193f4e63b16e754166e61ef9"
 }
